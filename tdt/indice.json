@@ -1,0 +1,205 @@
+{
+ "version": "2026-12-26 12:57",
+ "paises": {
+  "AD": {
+   "archivo": "europa/ad.json",
+   "version": "2026-12-26 12:15"
+  },
+  "AL": {
+   "archivo": "europa/al.json",
+   "version": "2026-12-26 12:15"
+  },
+  "AT": {
+   "archivo": "europa/at.json",
+   "version": "2026-12-26 11:03"
+  },
+  "BA": {
+   "archivo": "europa/ba.json",
+   "version": "2026-12-26 12:15"
+  },
+  "BE": {
+   "archivo": "europa/be.json",
+   "version": "2026-12-26 11:03"
+  },
+  "BG": {
+   "archivo": "europa/bg.json",
+   "version": "2026-12-26 12:15"
+  },
+  "BR": {
+   "archivo": "america/br.json",
+   "version": "2026-12-26 12:15"
+  },
+  "BY": {
+   "archivo": "europa/by.json",
+   "version": "2026-12-26 11:03"
+  },
+  "CH": {
+   "archivo": "europa/ch.json",
+   "version": "2026-12-26 11:03"
+  },
+  "CY": {
+   "archivo": "europa/cy.json",
+   "version": "2026-12-26 11:03"
+  },
+  "CZ": {
+   "archivo": "europa/cz.json",
+   "version": "2026-12-26 11:03"
+  },
+  "DE": {
+   "archivo": "europa/de.json",
+   "version": "2026-12-26 11:30"
+  },
+  "DK": {
+   "archivo": "europa/dk.json",
+   "version": "2026-12-26 11:54"
+  },
+  "EE": {
+   "archivo": "europa/ee.json",
+   "version": "2026-12-26 11:03"
+  },
+  "FI": {
+   "archivo": "europa/fi.json",
+   "version": "2026-12-26 11:10"
+  },
+  "FR": {
+   "archivo": "europa/fr.json",
+   "version": "2026-12-26 12:15"
+  },
+  "GB": {
+   "archivo": "europa/gb.json",
+   "version": "2026-12-26 12:15"
+  },
+  "GG": {
+   "archivo": "europa/gg.json",
+   "version": "2026-12-26 12:15"
+  },
+  "GI": {
+   "archivo": "europa/gi.json",
+   "version": "2026-12-26 11:54"
+  },
+  "GR": {
+   "archivo": "europa/gr.json",
+   "version": "2026-12-26 11:10"
+  },
+  "HR": {
+   "archivo": "europa/hr.json",
+   "version": "2026-12-26 12:15"
+  },
+  "HU": {
+   "archivo": "europa/hu.json",
+   "version": "2026-12-26 11:03"
+  },
+  "IE": {
+   "archivo": "europa/ie.json",
+   "version": "2026-12-26 11:54"
+  },
+  "IS": {
+   "archivo": "europa/is.json",
+   "version": "2026-12-26 11:15"
+  },
+  "IT": {
+   "archivo": "europa/it.json",
+   "version": "2026-12-26 12:15"
+  },
+  "JE": {
+   "archivo": "europa/je.json",
+   "version": "2026-12-26 12:15"
+  },
+  "LI": {
+   "archivo": "europa/li.json",
+   "version": "2026-12-26 12:17"
+  },
+  "LT": {
+   "archivo": "europa/lt.json",
+   "version": "2026-12-26 11:09"
+  },
+  "LU": {
+   "archivo": "europa/lu.json",
+   "version": "2026-12-26 11:03"
+  },
+  "LV": {
+   "archivo": "europa/lv.json",
+   "version": "2026-12-26 11:03"
+  },
+  "MC": {
+   "archivo": "europa/mc.json",
+   "version": "2026-12-26 12:15"
+  },
+  "MD": {
+   "archivo": "europa/md.json",
+   "version": "2026-12-26 12:15"
+  },
+  "ME": {
+   "archivo": "europa/me.json",
+   "version": "2026-12-26 12:15"
+  },
+  "MK": {
+   "archivo": "europa/mk.json",
+   "version": "2026-12-26 12:15"
+  },
+  "MT": {
+   "archivo": "europa/mt.json",
+   "version": "2026-12-26 11:03"
+  },
+  "NL": {
+   "archivo": "europa/nl.json",
+   "version": "2026-12-26 12:15"
+  },
+  "NO": {
+   "archivo": "europa/no.json",
+   "version": "2026-12-26 12:15"
+  },
+  "PL": {
+   "archivo": "europa/pl.json",
+   "version": "2026-12-26 11:03"
+  },
+  "PT": {
+   "archivo": "europa/pt.json",
+   "version": "2026-12-26 11:03"
+  },
+  "RO": {
+   "archivo": "europa/ro.json",
+   "version": "2026-12-26 11:54"
+  },
+  "RS": {
+   "archivo": "europa/rs.json",
+   "version": "2026-12-26 12:15"
+  },
+  "RU": {
+   "archivo": "europa/ru.json",
+   "version": "2026-12-26 12:15"
+  },
+  "SE": {
+   "archivo": "europa/se.json",
+   "version": "2026-12-26 11:03"
+  },
+  "SI": {
+   "archivo": "europa/si.json",
+   "version": "2026-12-26 11:10"
+  },
+  "SK": {
+   "archivo": "europa/sk.json",
+   "version": "2026-12-26 11:03"
+  },
+  "SM": {
+   "archivo": "europa/sm.json",
+   "version": "2026-12-26 12:15"
+  },
+  "UA": {
+   "archivo": "europa/ua.json",
+   "version": "2026-12-26 12:15"
+  },
+  "VA": {
+   "archivo": "europa/va.json",
+   "version": "2026-12-26 12:15"
+  },
+  "ES": {
+   "archivo": "europa/es.json",
+   "version": "2026-12-26 12:57"
+  },
+  "ES_municipios": {
+   "archivo": "europa/es_municipios.json",
+   "version": "2026-12-26 12:47"
+  }
+ }
+}
